@@ -36,10 +36,16 @@ export default function Experience() {
         </div>
       </div>
 
-      <a href="/pdf/cv.pdf" download className="cv-link">
-        <span>Ver curriculum completo</span>
-        <ExternalLink className="h-[13px] w-[13px]" />
-      </a>
+      <div className="div_cv">
+        <a href="/pdf/CV_ES.pdf" download className="cv-link">
+          <span>Ver curriculum completo (ESP)</span>
+          <ExternalLink className="h-[13px] w-[13px]" />
+        </a>
+        <a href="/pdf/CV_EN.pdf" download className="cv-link">
+          <span>View full resume (ENG)</span>
+          <ExternalLink className="h-[13px] w-[13px]" />
+        </a>
+      </div>
     </div>
   );
 }

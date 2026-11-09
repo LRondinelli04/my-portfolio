@@ -1021,6 +1021,11 @@
     border-color 0.2s ease;
 }
 
+.div_cv {
+  display: flex;
+  gap: 1rem;
+}
+
 .cv-link:hover {
   color: var(--fg);
   border-color: var(--portfolio-accent);
