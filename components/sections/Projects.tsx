@@ -16,7 +16,7 @@ export default function Projects() {
 
   return (
     <div>
-      <SectionHeader label="Proyectos" />
+      <SectionHeader label="Proyectos y Repositorios Destacados" />
 
       <Projects3DCarousel projects={featured} onDetails={setSelected} />
 
@@ -32,7 +32,7 @@ export default function Projects() {
           </p>
         </div>
         <Link href="/proyectos" className="cta-band-btn">
-          Ver todos los proyectos
+          Ver todo
           <ArrowRight className="h-[16px] w-[16px]" />
         </Link>
       </div>
